@@ -14,4 +14,4 @@ This is the **current cut as of 19 December 2026**, not a final approved version
 
 ## Honest note
 
-This is a practice reel, not a client reel. No commissioned work is claimed. The pieces it samples are labelled practice or sample on the [portfolio site](https://raaghav-arora.surge.sh).
+This is a practice reel, not a client reel. No commissioned work is claimed. The pieces it samples are labelled practice or sample on the [portfolio site](https://krisnaaroraa-cpu.github.io/).
