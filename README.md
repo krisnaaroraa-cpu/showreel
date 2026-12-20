@@ -2,7 +2,9 @@
 
 **45 seconds. Video editing, motion graphics and 3D.**
 
-File: [`raaghav_showreel_v5.mp4`](raaghav_showreel_v5.mp4) · 1080x1920 vertical · 30 fps · H.264 + AAC · 0:45
+Current cut: [`showreel-2026-v2.mp4`](showreel-2026-v2.mp4) · 1080x1920 vertical · 30 fps · H.264 + AAC · 0:45
+
+Previous cut: [`raaghav_showreel_v5.mp4`](raaghav_showreel_v5.mp4) · 0:27, kept for reference.
 
 ## What is in it
 
@@ -10,7 +12,7 @@ Video editing, motion graphics and 3D in one cut: short-form edits, kinetic type
 
 ## Status
 
-This is the **current cut as of 20 December 2026**, not a final approved version. The file is replaced when a newer cut lands. A 16:9 version of the same cut runs on Vimeo and Behance.
+This is the **current cut as of 20 December 2026**, not a final approved version. A newer cut replaces it here and the previous one moves down to reference. A 16:9 version of the same cut runs on Vimeo and Behance.
 
 ## Honest note
 
