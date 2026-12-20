@@ -1,8 +1,10 @@
 # Showreel — 2026
 
+<img src="showreel-poster.jpg" width="360" alt="A frame from the reel: a neon sign at night with a speed-ramp curve over it">
+
 **27 seconds. 13 shots. Video editing, motion graphics and 3D.**
 
-File: [`raaghav_showreel_v5.mp4`](raaghav_showreel_v5.mp4) · 1920x1080 · 30 fps · H.264 + AAC
+File: [`raaghav_showreel_v5.mp4`](raaghav_showreel_v5.mp4) · 1080x1920 vertical · 30 fps · H.264 + AAC · 0:27
 
 ## What is in it
 
